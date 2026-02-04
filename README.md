@@ -1,0 +1,1 @@
+# SD-KATOLIK-Parepare
